@@ -11,7 +11,6 @@ Free CI/CD you can use with a **personal GitHub account**, with the free-tier li
 | Zero setup | **GitHub Actions** | Built in. $12/month of compute, about 2,000 Linux minutes. |
 | The most free Linux minutes | **CircleCI Free** | 30,000 credits/month, about 6,000 min on Docker Small. No card. |
 | A second pool on top of Actions | **Semaphore** or **Buildkite Free** | $15 credits (about 2,000 Linux min) or 2,000 Linux vCPU-min per month. |
-| Faster GitHub Actions runners | **Blacksmith** | 3,000 free runner min/month. Change only the `runs-on` label. |
 | Free macOS for mobile apps | **Bitrise Hobby** or **Codemagic** | 500 min (Linux or macOS) or 250 macOS M2 min per month. |
 | Your own hardware | **GitHub Actions self-hosted** | Self-hosted runner minutes are free. |
 | Deploy a site on push | **Cloudflare Workers Builds / Pages** | 3,000 build min or 500 builds per month. |
@@ -26,7 +25,6 @@ Free CI/CD you can use with a **personal GitHub account**, with the free-tier li
 | Buildkite Free | Yes | Yes | 2,000 Linux vCPU-min | 10 jobs | Linux AMD64 (Small) | No | [link](https://buildkite.com/pricing) |
 | Semaphore | Yes | Yes | $15 credits (about 2,000 Linux x64 min) | 20 jobs | Linux x64/ARM, macOS | Not stated | [link](https://semaphore.io/pricing) |
 | Harness CI | Yes | Yes | 1,000 HSUs; 2,000 cloud credits | 2 Linux, 1 Windows, 1 macOS | Linux, Windows, macOS | No | [link](https://www.harness.io/pricing) |
-| Blacksmith | Yes | Yes | 3,000 runner min | Not stated | Linux x64/ARM, Windows, macOS | No | [link](https://blacksmith.sh/pricing) |
 | AppVeyor | No (paid from $29/mo) | Yes, OSS | Unlimited for public projects | 1 | Windows, Linux, macOS | No | [link](https://www.appveyor.com/pricing/) |
 | Codemagic | Yes | Yes | 250 macOS M2 min | 1 | macOS (free minutes) | No | [link](https://codemagic.io/pricing) |
 | Bitrise Hobby | Yes, 1 private app | Yes, unlimited | 500 min | Not stated | Linux, macOS | Yes, $0 verification | [link](https://bitrise.io/hobby-plan) |
@@ -57,7 +55,7 @@ Free CI/CD you can use with a **personal GitHub account**, with the free-tier li
 - **Free:** 1 Microsoft-hosted job with 1,800 min/month for private projects, max 60 min per job. Plus 1 self-hosted job with unlimited minutes.
 - **Gotcha:** new organizations may not get the Microsoft-hosted free grant automatically. Microsoft's docs say to link an Azure subscription to enable it, and Microsoft Q&A (January 2026) says new orgs may need to submit the free parallel jobs request form, which takes about 4-5 business days.
 - **Gotcha:** public projects in Azure DevOps are retired, and existing ones become private in 2027. Plan on the private-project limits.
-- Connects to GitHub repos, including personal ones.
+- Connects to GitHub repos owned by a personal user account or an organization.
 
 ### Buildkite (Free plan)
 - **Free:** up to 5 users, 10 concurrent jobs, 2,000 Linux AMD64 vCPU-minutes/month on Small hosted agents.
@@ -76,11 +74,6 @@ Free CI/CD you can use with a **personal GitHub account**, with the free-tier li
 - **Harness Cloud:** CI docs say Free plans get 2,000 cloud credits/month. Linux xsmall multiplier 1, Windows small 4, macOS M4 36.
 - **Concurrency on Harness Cloud:** 2 Linux, 1 Windows, 1 macOS. Stage timeout on Free is 30 min.
 - **Gotcha:** Harness now bills in HSUs, while the CI docs still describe cloud credits. Check which meter your account shows.
-
-### Blacksmith (GitHub Actions runners)
-- **Free:** 3,000 min/month, no credit card.
-- **Rates after that:** Ubuntu x64 $0.004/min, Ubuntu ARM $0.0025, Windows $0.008, macOS M4 $0.08.
-- Drop-in runners: change the `runs-on` label in your workflow.
 
 ### AppVeyor (public repos only)
 - **Free:** unlimited public open-source projects, 1 concurrent job, 5 self-hosted jobs.
@@ -134,6 +127,7 @@ Free CI/CD you can use with a **personal GitHub account**, with the free-tier li
 
 Checked on December 26, 2026. These don't have an ongoing free tier for a personal GitHub account, or no longer exist:
 
+- **Blacksmith:** has a free tier (3,000 runner min/month), but its [quickstart docs](https://docs.blacksmith.sh/introduction/quickstart) say it "is limited to GitHub organizations and not available for personal repositories." Not usable for repos on a personal GitHub account.
 - **Cirrus CI:** shut down on June 1, 2026.
 - **Earthly:** Earthly Cloud and Satellites, including free tiers, stopped on July 16, 2025.
 - **Travis CI:** paid from $15/month. The docs say free trial plans are "currently unavailable". OSS credits for public repos are granted on request.
