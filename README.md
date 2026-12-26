@@ -23,21 +23,21 @@ Free CI/CD you can use with a **personal GitHub account**, with the free-tier li
 
 | Provider | Private repos? | Public repos? | Free monthly quota | Concurrency | Runner OS | Credit card? | GHA `runs-on`? | Pricing |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| GitHub Actions | Yes | Yes, unlimited | $12 compute (about 2,000 Linux min) | 20 jobs (5 macOS) | Linux, Windows, macOS | No (needed only to go past quota) | Yes (native) | [link](https://docs.github.com/en/billing/concepts/product-billing/github-actions) |
-| InstaBox CI | Yes | Yes | Free plan: 1 machine (4 vCPU / 8 GiB), 100 job starts/UTC day; monthly free hours not published | 1 machine at a time | Linux (Ubuntu 24.04); macOS paid | Yes, card on file required | Yes (drop-in runner) | [link](https://instabox.sh/docs/use-cases/ci) |
-| Ubicloud runners | Yes | Yes | $2.50 credit (about 1,250 min on 2 vCPU) | Not stated | Linux x64, arm64 | Yes, required | Yes (drop-in runner) | [link](https://www.ubicloud.com/docs/about/pricing) |
-| Google Cloud Build | Yes | Yes | 2,500 min on e2-standard-2 | Not stated | Linux | GCP billing account required | No (own YAML) | [link](https://cloud.google.com/build/pricing) |
-| AWS CodeBuild | Yes | Yes | 100 min (general1.small / arm1.small) or 6,000 Lambda build seconds | Not stated | Linux x86, Arm | AWS account required | Yes (drop-in runner) | [link](https://aws.amazon.com/codebuild/pricing/) |
-| CircleCI | Yes | Yes, plus OSS credits | 30,000 credits (about 6,000 Docker Small min) | 30 (1 macOS) | Linux x86/Arm, Windows, macOS | No | No (own YAML) | [link](https://circleci.com/pricing/) |
-| Azure Pipelines | Yes | Public projects retired | 1,800 min, 1 job | 1 | Linux, Windows, macOS | Azure subscription link; free grant may need a request | No (own YAML) | [link](https://azure.microsoft.com/en-us/pricing/details/devops/azure-devops-services/) |
-| Buildkite Free | Yes | Yes | 2,000 Linux vCPU-min | 10 jobs | Linux AMD64 (Small) | No | No (own YAML) | [link](https://buildkite.com/pricing) |
-| Semaphore | Yes | Yes | $15 credits (about 2,000 Linux x64 min) | 20 jobs | Linux x64/ARM, macOS | Not stated | No (own YAML) | [link](https://semaphore.io/pricing) |
-| Harness CI | Yes | Yes | 1,000 HSUs; 2,000 cloud credits | 2 Linux, 1 Windows, 1 macOS | Linux, Windows, macOS | No | No (own YAML) | [link](https://www.harness.io/pricing) |
-| AppVeyor | No (paid from $29/mo) | Yes, OSS | Unlimited for public projects | 1 | Windows, Linux, macOS | No | No (own YAML) | [link](https://www.appveyor.com/pricing/) |
-| Codemagic | Yes | Yes | 250 macOS M2 min | 1 | macOS (free minutes) | No | No (own YAML) | [link](https://codemagic.io/pricing) |
-| Bitrise Hobby | Yes, 1 private app | Yes, unlimited | 500 min | Not stated | Linux, macOS | Yes, $0 verification | No (own YAML) | [link](https://bitrise.io/hobby-plan) |
-| Expo EAS | Yes | Yes | 15 Android + 15 iOS builds; 60 CI/CD Workflow min | 5 (1 macOS) | Android, iOS | No | No (own config) | [link](https://expo.dev/pricing) |
-| Appcircle | Yes | Yes | 20 builds, 30 min max each | 1 | Mobile build machines | Not stated | No (own config) | [link](https://appcircle.io/pricing) |
+| [GitHub Actions](https://github.com/features/actions) | Yes | Yes, unlimited | $12 compute (about 2,000 Linux min) | 20 jobs (5 macOS) | Linux, Windows, macOS | No (needed only to go past quota) | Yes (native) | [link](https://docs.github.com/en/billing/concepts/product-billing/github-actions) |
+| [InstaBox CI](https://instabox.sh) | Yes | Yes | Free plan: 1 machine (4 vCPU / 8 GiB), 100 job starts/UTC day; monthly free hours not published | 1 machine at a time | Linux (Ubuntu 24.04); macOS paid | Yes, card on file required | Yes (drop-in runner) | [link](https://instabox.sh/docs/use-cases/ci) |
+| [Ubicloud runners](https://www.ubicloud.com) | Yes | Yes | $2.50 credit (about 1,250 min on 2 vCPU) | Not stated | Linux x64, arm64 | Yes, required | Yes (drop-in runner) | [link](https://www.ubicloud.com/docs/about/pricing) |
+| [Google Cloud Build](https://cloud.google.com/build) | Yes | Yes | 2,500 min on e2-standard-2 | Not stated | Linux | GCP billing account required | No (own YAML) | [link](https://cloud.google.com/build/pricing) |
+| [AWS CodeBuild](https://aws.amazon.com/codebuild/) | Yes | Yes | 100 min (general1.small / arm1.small) or 6,000 Lambda build seconds | Not stated | Linux x86, Arm | AWS account required | Yes (drop-in runner) | [link](https://aws.amazon.com/codebuild/pricing/) |
+| [CircleCI](https://circleci.com) | Yes | Yes, plus OSS credits | 30,000 credits (about 6,000 Docker Small min) | 30 (1 macOS) | Linux x86/Arm, Windows, macOS | No | No (own YAML) | [link](https://circleci.com/pricing/) |
+| [Azure Pipelines](https://azure.microsoft.com/en-us/products/devops/pipelines) | Yes | Public projects retired | 1,800 min, 1 job | 1 | Linux, Windows, macOS | Azure subscription link; free grant may need a request | No (own YAML) | [link](https://azure.microsoft.com/en-us/pricing/details/devops/azure-devops-services/) |
+| [Buildkite Free](https://buildkite.com) | Yes | Yes | 2,000 Linux vCPU-min | 10 jobs | Linux AMD64 (Small) | No | No (own YAML) | [link](https://buildkite.com/pricing) |
+| [Semaphore](https://semaphore.io) | Yes | Yes | $15 credits (about 2,000 Linux x64 min) | 20 jobs | Linux x64/ARM, macOS | Not stated | No (own YAML) | [link](https://semaphore.io/pricing) |
+| [Harness CI](https://www.harness.io/products/continuous-integration) | Yes | Yes | 1,000 HSUs; 2,000 cloud credits | 2 Linux, 1 Windows, 1 macOS | Linux, Windows, macOS | No | No (own YAML) | [link](https://www.harness.io/pricing) |
+| [AppVeyor](https://www.appveyor.com) | No (paid from $29/mo) | Yes, OSS | Unlimited for public projects | 1 | Windows, Linux, macOS | No | No (own YAML) | [link](https://www.appveyor.com/pricing/) |
+| [Codemagic](https://codemagic.io) | Yes | Yes | 250 macOS M2 min | 1 | macOS (free minutes) | No | No (own YAML) | [link](https://codemagic.io/pricing) |
+| [Bitrise Hobby](https://bitrise.io) | Yes, 1 private app | Yes, unlimited | 500 min | Not stated | Linux, macOS | Yes, $0 verification | No (own YAML) | [link](https://bitrise.io/hobby-plan) |
+| [Expo EAS](https://expo.dev/eas) | Yes | Yes | 15 Android + 15 iOS builds; 60 CI/CD Workflow min | 5 (1 macOS) | Android, iOS | No | No (own config) | [link](https://expo.dev/pricing) |
+| [Appcircle](https://appcircle.io) | Yes | Yes | 20 builds, 30 min max each | 1 | Mobile build machines | Not stated | No (own config) | [link](https://appcircle.io/pricing) |
 
 ## General-purpose CI/CD
 
@@ -141,11 +141,11 @@ Free CI/CD you can use with a **personal GitHub account**, with the free-tier li
 
 | Provider | Free quota | Concurrency | Notes | Pricing |
 | --- | --- | --- | --- | --- |
-| Cloudflare Workers Builds | 3,000 build min/month | 1 | 20 min timeout, 2 vCPU | [link](https://developers.cloudflare.com/workers/ci-cd/builds/limits-and-pricing/) |
-| Cloudflare Pages | 500 builds/month | 1 | 20 min timeout | [link](https://developers.cloudflare.com/pages/platform/limits/) |
-| Vercel Hobby | 100 deployments/day | Not stated | Personal, non-commercial use only | [link](https://vercel.com/docs/plans/hobby) |
-| Netlify Free | 300 credits/month, hard limit | 1 | Production deploy = 15 credits (about 20/month if nothing else uses credits) | [link](https://www.netlify.com/pricing/) |
-| Render Hobby | 500 build pipeline min/month | Not stated | Static sites free; free web services spin down after 15 min idle | [link](https://render.com/pricing) |
+| [Cloudflare Workers Builds](https://developers.cloudflare.com/workers/ci-cd/builds/) | 3,000 build min/month | 1 | 20 min timeout, 2 vCPU | [link](https://developers.cloudflare.com/workers/ci-cd/builds/limits-and-pricing/) |
+| [Cloudflare Pages](https://pages.cloudflare.com) | 500 builds/month | 1 | 20 min timeout | [link](https://developers.cloudflare.com/pages/platform/limits/) |
+| [Vercel Hobby](https://vercel.com) | 100 deployments/day | Not stated | Personal, non-commercial use only | [link](https://vercel.com/docs/plans/hobby) |
+| [Netlify Free](https://www.netlify.com) | 300 credits/month, hard limit | 1 | Production deploy = 15 credits (about 20/month if nothing else uses credits) | [link](https://www.netlify.com/pricing/) |
+| [Render Hobby](https://render.com) | 500 build pipeline min/month | Not stated | Static sites free; free web services spin down after 15 min idle | [link](https://render.com/pricing) |
 
 - **Netlify:** deploy previews, branch deploys and failed deploys don't use credits. Private repos owned by a GitHub organization need Pro.
 - **Vercel:** Hobby builds use 2 vCPU and 8 GB memory. The terms limit Hobby to personal or non-commercial use.
