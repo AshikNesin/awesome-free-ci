@@ -12,7 +12,8 @@ Free CI/CD you can use with a **personal GitHub account**, with the free-tier li
 | The most free Linux minutes | **CircleCI Free** | 30,000 credits/month, about 6,000 min on Docker Small. No card. |
 | A second pool on top of Actions | **Semaphore** or **Buildkite Free** | $15 credits (about 2,000 Linux min) or 2,000 Linux vCPU-min per month. |
 | Free macOS for mobile apps | **Bitrise Hobby** or **Codemagic** | 500 min (Linux or macOS) or 250 macOS M2 min per month. |
-| Keep your `.github/workflows`, free runners | **Ubicloud** or **InstaBox CI** | Drop-in `runs-on` runners. Ubicloud: $2.50/month credit (about 1,250 min), card required. InstaBox: Free plan, card required. |
+| Keep your `.github/workflows`, free runners, no card | **Groundbox**, **Runloft**, **Checklane** or **Avrea** | Drop-in `runs-on` runners with 3,000 free Linux min/month each (Avrea: $12 monthly credit). Checklane checks new teams by hand first. |
+| Keep your `.github/workflows`, card OK | **Ubicloud** or **InstaBox CI** | Drop-in `runs-on` runners. Ubicloud: $2.50/month credit (about 1,250 min), card required. InstaBox: Free plan, card required. |
 | More free Linux minutes from the clouds | **Google Cloud Build** or **AWS CodeBuild** | 2,500 min or 100 min per month. Both need a cloud billing account. |
 | Your own hardware | **GitHub Actions self-hosted** | Self-hosted runner minutes are free. |
 | Deploy a site on push | **Cloudflare Workers Builds / Pages** | 3,000 build min or 500 builds per month. |
@@ -28,6 +29,10 @@ Free CI/CD you can use with a **personal GitHub account**, with the free-tier li
 | [Ubicloud runners](https://www.ubicloud.com) | Yes | Yes | $2.50 credit (about 1,250 min on 2 vCPU) | Not stated | Linux x64, arm64 | Yes, required | Yes (drop-in runner) | [link](https://www.ubicloud.com/docs/about/pricing) |
 | [Google Cloud Build](https://cloud.google.com/build) | Yes | Yes | 2,500 min on e2-standard-2 | Not stated | Linux | GCP billing account required | No (own YAML) | [link](https://cloud.google.com/build/pricing) |
 | [AWS CodeBuild](https://aws.amazon.com/codebuild/) | Yes | Yes | 100 min (general1.small / arm1.small) or 6,000 Lambda build seconds | Not stated | Linux x86, Arm | AWS account required | Yes (drop-in runner) | [link](https://aws.amazon.com/codebuild/pricing/) |
+| [Groundbox](https://groundbox.dev) | Yes | Yes | 3,000 min on 2 vCPU Linux (same value on any runner up to 16 vCPU), then $5 one-time credit | 20 jobs | Linux x64/arm64, Windows, macOS | No | Yes (drop-in runner) | [link](https://groundbox.dev/pricing) |
+| [Runloft](https://runloft.dev) | Yes | Not stated | 3,000 Linux min on 2 vCPU | 200 soft cap; free minutes start up to 8 jobs at once on 2 vCPU | Linux x64 (2 and 4 vCPU) | No | Yes (drop-in runner) | [link](https://runloft.dev/pricing) |
+| [Checklane](https://checklane.sh) | Yes | Yes | 3,000 min on 2 vCPU | 32 vCPUs at once | Linux x64 | No (new teams checked by hand first) | Yes (drop-in runner) | [link](https://checklane.sh/pricing) |
+| [Avrea](https://avrea.com) | Yes | Yes | $12 credit (3,000 min on 2 vCPU Linux x86) | Lower caps on free minutes; 64 vCPUs at once without a card | Linux x86/ARM, Windows, macOS | No (needed only to go past quota) | Yes (drop-in runner) | [link](https://avrea.com/pricing) |
 | [CircleCI](https://circleci.com) | Yes | Yes, plus OSS credits | 30,000 credits (about 6,000 Docker Small min) | 30 (1 macOS) | Linux x86/Arm, Windows, macOS | No | No (own YAML) | [link](https://circleci.com/pricing/) |
 | [Azure Pipelines](https://azure.microsoft.com/en-us/products/devops/pipelines) | Yes | Public projects retired | 1,800 min, 1 job | 1 | Linux, Windows, macOS | Azure subscription link; free grant may need a request | No (own YAML) | [link](https://azure.microsoft.com/en-us/pricing/details/devops/azure-devops-services/) |
 | [Buildkite Free](https://buildkite.com) | Yes | Yes | 2,000 Linux vCPU-min | 10 jobs | Linux AMD64 (Small) | No | No (own YAML) | [link](https://buildkite.com/pricing) |
@@ -67,6 +72,39 @@ Free CI/CD you can use with a **personal GitHub account**, with the free-tier li
 - **Personal accounts:** the quickstart describes connecting "your GitHub Account" and shows your repositories. No org-only restriction is stated.
 - **Drop-in:** change `runs-on: ubuntu-latest` to `ubicloud-standard-2`.
 - 30 GB free cache per repo (100 GB with premium runners).
+
+### Groundbox (GitHub Actions runners)
+- **Free plan:** $0, free forever, 3,000 CI minutes/month, counted as 2 vCPU minutes, on any size up to 16 vCPU. 32 vCPU runners need a paid plan.
+- **Other OS:** the same minutes cover Linux arm64, Windows and macOS at their multipliers. A Windows minute uses 2x its size. A `groundbox-macos-6vcpu` minute uses 7, and `groundbox-macos` uses 15, so 3,000 minutes are about 428 or 200 macOS minutes.
+- **After the minutes:** jobs use the free plan's $5 of one-time credit. When both are used, new jobs wait until you add a card, start the $20 plan, or the month resets.
+- **Limits:** 20 CI jobs at once, 1 hour max per job. A GitHub account under 7 days old, or a personal account with no public repositories, gets 30-minute jobs on the free plan.
+- **Card:** not needed. The free plan needs no card.
+- **Personal accounts:** supported. The GitHub App installs "on an organization or on your personal account".
+- **Drop-in:** change `runs-on` to a label such as `groundbox-4vcpu`. Private and public repositories both run.
+
+### Runloft (GitHub Actions runners)
+- **Free:** 3,000 Linux minutes per GitHub account or organization per calendar month (UTC), counted in 2 vCPU minutes. A minute on 4 vCPU uses two. Unused minutes don't roll over.
+- **Runners:** Linux x64, 2 vCPU / 8 GB and 4 vCPU / 12 GB. Larger Linux, arm64, Windows and macOS are listed but not served yet.
+- **Concurrency:** 200 concurrent jobs by default. Each running job holds its 6-hour maximum against the free minutes left, so a full month's free minutes start up to 8 jobs at once on 2 vCPU (4 on 4 vCPU).
+- **Card:** not needed to start. Past the free minutes, you buy prepaid credit by card.
+- **Personal accounts:** supported. The pricing page lists "Personal GitHub accounts and organizations".
+- **Drop-in:** change `runs-on` to `runloft-ubuntu-24.04` (2 vCPU) or `runloft-ubuntu-24.04-4cpu`.
+
+### Checklane (GitHub Actions runners)
+- **Free:** 3,000 minutes per calendar month (UTC) on 2 vCPU, or 1,500 on 4 vCPU. Used before credit. Unused minutes don't carry over.
+- **Gotcha:** Checklane checks new teams by hand before their free minutes start. Buying credit skips that check.
+- **Concurrency:** 32 vCPUs at once to start. Jobs over the limit wait.
+- **Card:** not needed. The docs say free minutes can be used before adding a card.
+- **Personal accounts:** supported. On a personal account you install "Checklane Personal".
+- **Drop-in:** change `runs-on` to `checklane` or a size label such as `checklane-2vcpu`. Linux x64 only, Ubuntu 24.04 or 26.04.
+
+### Avrea (GitHub Actions runners)
+- **Free:** Pay as you go is $0/month plus usage and "includes $12 in monthly credit". The docs count that as 3,000 free minutes on 2 vCPU Linux x86 (6,000 on 1 vCPU, 1,500 on 4 vCPU / 16 GB). The credit resets monthly and doesn't carry over.
+- **Runners:** Linux x86 and ARM, Windows, macOS.
+- **Concurrency:** accounts on free minutes start with lower caps. Without a payment method, limits are 64 vCPUs at once, 2 hours per job and 256 queued jobs. When the free minutes run out, new jobs stop unless a card is on file.
+- **Card:** not needed for the free minutes.
+- **Personal accounts:** supported. A personal GitHub account installs the Repository App, which "registers runners on each repository".
+- **Drop-in:** change `runs-on` to a label such as `avrea-ubuntu-24.04-2-vcpu`.
 
 ### Google Cloud Build
 - **Free:** 2,500 build-minutes/month per billing account, on e2-standard-2 (2 vCPU, 8 GB) in the default pool. Google calls this a promotional free tier, subject to change.
